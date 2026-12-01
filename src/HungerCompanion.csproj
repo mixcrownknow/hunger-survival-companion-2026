@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>HungerCompanion</RootNamespace>
+    <AssemblyName>HungerCompanion</AssemblyName>
+    <Authors>HungerCompanion Contributors</Authors>
+    <Company>HungerCompanion Contributors</Company>
+    <Version>1.0.0</Version>
+    <Description>Read-only survival companion for HUNGER: extraction route planner, merchant price tracker and co-op role reference.</Description>
+  </PropertyGroup>
+
+</Project>
